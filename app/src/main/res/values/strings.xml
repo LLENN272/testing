@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Manga Live Translator</string>
+    <string name="start_button">Start floating translator</string>
+    <string name="stop_button">Stop</string>
+    <string name="notification_channel_name">Manga Translator running</string>
+    <string name="notification_text">Tap the floating button over any app to translate what\'s on screen</string>
+    <string name="permission_overlay_needed">This needs \"draw over other apps\" permission first. Opening settings…</string>
+</resources>
